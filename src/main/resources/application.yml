@@ -7,3 +7,7 @@ spring:
       chat:
         options:
           model: llama3.2
+  http:
+    client:
+      connect-timeout: 5s
+      read-timeout: 1s
